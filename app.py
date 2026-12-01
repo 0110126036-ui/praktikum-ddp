@@ -7,7 +7,7 @@ st.caption("Aplikasi Untuk Memantau Penjualan")
 
 # Membaca dataset dan hitung emzet penjualan
 data = pd.read_csv(
-    Path(__file__).with_name ("Penjualan_kantin.csv"),
+    path(__file__).with_name ("Penjualan_kantin.csv"),
     parse_dates=["tanggal"]
 )
 data["omzet"] = data["harga_satuan"] * data["jumlah"]
